@@ -106,11 +106,11 @@ GHZ-State-Analysis/
 ├── README.md
 ├── GHZ_State_Analysis.ipynb
 ├── requirements.txt
-└── presentation.pdf
+└── presentation.pptx
 ```
 
 ## Author
 
-**Name:** [Your Name]  
+**Name:** Bhoomika D A  
 **Project:** 1M1B Quantum Computing Virtual Internship  
 **Project Type:** Simulation-based Quantum Computing Project
